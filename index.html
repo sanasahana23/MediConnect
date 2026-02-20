@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediConnect — Telemedicine | Your Health, One Click Away</title>
+    <meta name="description" content="MediConnect offers 24/7 online doctor consultations, e-prescriptions, mental health support, and more. Quality healthcare from the comfort of your home.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========== HEADER ========== -->
+    <header class="header" id="header">
+        <div class="container header__container">
+            <a href="#" class="header__logo">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-heartbeat"></i>
+                </div>
+                <span>Medi<strong>Connect</strong></span>
+            </a>
+            <nav class="header__nav" id="navbar">
+                <ul class="nav__list">
+                    <li><a href="#home" class="nav__link active">Home</a></li>
+                    <li><a href="#services" class="nav__link">Services</a></li>
+                    <li><a href="#doctors" class="nav__link">Doctors</a></li>
+                    <li><a href="#testimonials" class="nav__link">Testimonials</a></li>
+                    <li><a href="#faq" class="nav__link">FAQ</a></li>
+                </ul>
+            </nav>
+            <div class="header__actions">
+                <a href="#contact" class="btn btn--primary btn--sm">Book Appointment</a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="home">
+        <div class="hero__bg-shapes">
+            <div class="shape shape--1"></div>
+            <div class="shape shape--2"></div>
+            <div class="shape shape--3"></div>
+        </div>
+        <div class="container hero__container">
+            <div class="hero__content" data-animate="fade-right">
+                <span class="hero__badge">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    Trusted by 50,000+ Patients
+                </span>
+                <h1 class="hero__title">
+                    Your Health, <br>
+                    <span class="gradient-text">One Click Away</span>
+                </h1>
+                <p class="hero__description">
+                    Connect with certified doctors instantly through secure video consultations. 
+                    Get prescriptions, lab reports, and mental health support — all from the comfort of your home.
+                </p>
+                <div class="hero__cta">
+                    <a href="#services" class="btn btn--primary btn--lg">
+                        <i class="fa-solid fa-video"></i>
+                        Start Consultation
+                    </a>
+                    <a href="#how-it-works" class="btn btn--outline btn--lg">
+                        <i class="fa-solid fa-circle-play"></i>
+                        How It Works
+                    </a>
+                </div>
+                <div class="hero__stats-mini">
+                    <div class="hero__stat-item">
+                        <div class="hero__avatars">
+                            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Patient">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Patient">
+                            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Patient">
+                            <span class="hero__avatar-count">+50k</span>
+                        </div>
+                        <p>Happy Patients Worldwide</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero__visual" data-animate="fade-left">
+                <div class="hero__image-wrapper">
+                    <div class="hero__floating-card hero__floating-card--1">
+                        <i class="fa-solid fa-video"></i>
+                        <div>
+                            <strong>Live Consultation</strong>
+                            <span>Dr. Smith is available</span>
+                        </div>
+                    </div>
+                    <div class="hero__floating-card hero__floating-card--2">
+                        <i class="fa-solid fa-check-circle"></i>
+                        <div>
+                            <strong>Prescription Sent</strong>
+                            <span>Just now</span>
+                        </div>
+                    </div>
+                    <!-- Hero SVG Illustration -->
+                    <svg class="hero__illustration" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#1e88e5;stop-opacity:0.15"/>
+                                <stop offset="100%" style="stop-color:#00bfa5;stop-opacity:0.15"/>
+                            </linearGradient>
+                            <linearGradient id="screenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#1e88e5;stop-opacity:1"/>
+                                <stop offset="100%" style="stop-color:#00bfa5;stop-opacity:1"/>
+                            </linearGradient>
+                        </defs>
+                        <!-- Background circle -->
+                        <circle cx="250" cy="250" r="220" fill="url(#bgGrad)"/>
+                        <!-- Tablet/Screen -->
+                        <rect x="120" y="100" width="260" height="300" rx="20" fill="#ffffff" stroke="#e0e0e0" stroke-width="2"/>
+                        <rect x="120" y="100" width="260" height="45" rx="20" fill="url(#screenGrad)"/>
+                        <rect x="120" y="125" width="260" height="20" fill="url(#screenGrad)"/>
+                        <!-- Camera dot -->
+                        <circle cx="250" cy="115" r="5" fill="rgba(255,255,255,0.6)"/>
+                        <!-- Doctor avatar -->
+                        <circle cx="250" cy="220" r="45" fill="#e3f2fd"/>
+                        <circle cx="250" cy="205" r="18" fill="#1e88e5"/>
+                        <ellipse cx="250" cy="245" rx="30" ry="18" fill="#1e88e5"/>
+                        <!-- Stethoscope icon -->
+                        <circle cx="270" cy="235" r="8" fill="none" stroke="#00bfa5" stroke-width="2.5"/>
+                        <path d="M270 227 Q270 215 260 210" fill="none" stroke="#00bfa5" stroke-width="2.5"/>
+                        <!-- Chat bubbles -->
+                        <rect x="145" y="280" width="100" height="25" rx="12" fill="#e8f5e9"/>
+                        <rect x="255" y="280" width="100" height="25" rx="12" fill="#e3f2fd"/>
+                        <rect x="145" y="315" width="80" height="25" rx="12" fill="#e3f2fd"/>
+                        <rect x="275" y="315" width="80" height="25" rx="12" fill="#e8f5e9"/>
+                        <!-- CTA button on screen -->
+                        <rect x="185" y="355" width="130" height="30" rx="15" fill="url(#screenGrad)"/>
+                        <text x="250" y="375" text-anchor="middle" fill="white" font-size="11" font-family="Inter">Join Call</text>
+                        <!-- Floating icons -->
+                        <g opacity="0.7">
+                            <circle cx="90" cy="180" r="22" fill="#e8f5e9"/>
+                            <text x="90" y="186" text-anchor="middle" font-size="16">💊</text>
+                        </g>
+                        <g opacity="0.7">
+                            <circle cx="410" cy="160" r="22" fill="#fce4ec"/>
+                            <text x="410" y="166" text-anchor="middle" font-size="16">❤️</text>
+                        </g>
+                        <g opacity="0.7">
+                            <circle cx="400" cy="340" r="22" fill="#e3f2fd"/>
+                            <text x="400" y="346" text-anchor="middle" font-size="16">🩺</text>
+                        </g>
+                        <g opacity="0.7">
+                            <circle cx="100" cy="330" r="22" fill="#fff3e0"/>
+                            <text x="100" y="336" text-anchor="middle" font-size="16">📋</text>
+                        </g>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SERVICES ========== -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Our Services</span>
+                <h2 class="section-title">Comprehensive <span class="gradient-text">Healthcare</span> Solutions</h2>
+                <p class="section-subtitle">Everything you need for complete healthcare management, accessible anytime, anywhere.</p>
+            </div>
+            <div class="services__grid">
+                <div class="service-card" data-animate="fade-up" data-delay="0">
+                    <div class="service-card__icon" style="--accent: #1e88e5;">
+                        <i class="fa-solid fa-video"></i>
+                    </div>
+                    <h3 class="service-card__title">Video Consultation</h3>
+                    <p class="service-card__desc">Face-to-face consultations with certified doctors through HD video calls. Available 24/7.</p>
+                    <a href="#" class="service-card__link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card" data-animate="fade-up" data-delay="100">
+                    <div class="service-card__icon" style="--accent: #00bfa5;">
+                        <i class="fa-solid fa-robot"></i>
+                    </div>
+                    <h3 class="service-card__title">AI Symptom Checker</h3>
+                    <p class="service-card__desc">Get instant preliminary assessments powered by advanced AI before your doctor visit.</p>
+                    <a href="#" class="service-card__link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card" data-animate="fade-up" data-delay="200">
+                    <div class="service-card__icon" style="--accent: #7c4dff;">
+                        <i class="fa-solid fa-prescription-bottle-medical"></i>
+                    </div>
+                    <h3 class="service-card__title">E-Prescriptions</h3>
+                    <p class="service-card__desc">Receive digital prescriptions instantly after your consultation. Sent directly to your pharmacy.</p>
+                    <a href="#" class="service-card__link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card" data-animate="fade-up" data-delay="300">
+                    <div class="service-card__icon" style="--accent: #ff6b6b;">
+                        <i class="fa-solid fa-brain"></i>
+                    </div>
+                    <h3 class="service-card__title">Mental Health</h3>
+                    <p class="service-card__desc">Access licensed therapists and counselors for anxiety, depression, and stress management.</p>
+                    <a href="#" class="service-card__link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card" data-animate="fade-up" data-delay="400">
+                    <div class="service-card__icon" style="--accent: #ff9800;">
+                        <i class="fa-solid fa-flask-vial"></i>
+                    </div>
+                    <h3 class="service-card__title">Lab Reports</h3>
+                    <p class="service-card__desc">Book home sample collection and receive digital lab reports within hours.</p>
+                    <a href="#" class="service-card__link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card" data-animate="fade-up" data-delay="500">
+                    <div class="service-card__icon" style="--accent: #e91e63;">
+                        <i class="fa-solid fa-truck-medical"></i>
+                    </div>
+                    <h3 class="service-card__title">24/7 Emergency</h3>
+                    <p class="service-card__desc">Round-the-clock emergency consultations with specialists for urgent medical needs.</p>
+                    <a href="#" class="service-card__link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== HOW IT WORKS ========== -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">How It Works</span>
+                <h2 class="section-title">Get Started in <span class="gradient-text">4 Easy Steps</span></h2>
+                <p class="section-subtitle">Our streamlined process makes it effortless to access quality healthcare.</p>
+            </div>
+            <div class="steps__grid">
+                <div class="step-card" data-animate="fade-up" data-delay="0">
+                    <div class="step-card__number">01</div>
+                    <div class="step-card__icon">
+                        <i class="fa-solid fa-user-plus"></i>
+                    </div>
+                    <h3 class="step-card__title">Create Account</h3>
+                    <p class="step-card__desc">Sign up in under a minute with your basic details and medical history.</p>
+                </div>
+                <div class="step-card" data-animate="fade-up" data-delay="150">
+                    <div class="step-card__number">02</div>
+                    <div class="step-card__icon">
+                        <i class="fa-solid fa-user-doctor"></i>
+                    </div>
+                    <h3 class="step-card__title">Choose Your Doctor</h3>
+                    <p class="step-card__desc">Browse specialists by category, rating, and availability to find the best fit.</p>
+                </div>
+                <div class="step-card" data-animate="fade-up" data-delay="300">
+                    <div class="step-card__number">03</div>
+                    <div class="step-card__icon">
+                        <i class="fa-solid fa-laptop-medical"></i>
+                    </div>
+                    <h3 class="step-card__title">Start Consultation</h3>
+                    <p class="step-card__desc">Connect via HD video call and discuss your health concerns in real time.</p>
+                </div>
+                <div class="step-card" data-animate="fade-up" data-delay="450">
+                    <div class="step-card__number">04</div>
+                    <div class="step-card__icon">
+                        <i class="fa-solid fa-file-prescription"></i>
+                    </div>
+                    <h3 class="step-card__title">Get Prescription</h3>
+                    <p class="step-card__desc">Receive your e-prescription and follow-up plan instantly after the session.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== DOCTORS ========== -->
+    <section class="doctors" id="doctors">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Our Specialists</span>
+                <h2 class="section-title">Meet Our <span class="gradient-text">Expert Doctors</span></h2>
+                <p class="section-subtitle">Highly qualified and experienced professionals ready to help you.</p>
+            </div>
+            <div class="doctors__grid">
+                <div class="doctor-card" data-animate="fade-up" data-delay="0">
+                    <div class="doctor-card__image">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Dr. Sarah Mitchell">
+                        <div class="doctor-card__status">
+                            <span class="status-dot"></span> Available
+                        </div>
+                    </div>
+                    <div class="doctor-card__info">
+                        <h3>Dr. Sarah Mitchell</h3>
+                        <span class="doctor-card__specialty">Cardiologist</span>
+                        <div class="doctor-card__meta">
+                            <div class="doctor-card__rating">
+                                <i class="fa-solid fa-star"></i> 4.9
+                            </div>
+                            <span>12+ yrs experience</span>
+                        </div>
+                        <a href="#" class="btn btn--primary btn--sm btn--full">Book Appointment</a>
+                    </div>
+                </div>
+                <div class="doctor-card" data-animate="fade-up" data-delay="100">
+                    <div class="doctor-card__image">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Dr. James Anderson">
+                        <div class="doctor-card__status">
+                            <span class="status-dot"></span> Available
+                        </div>
+                    </div>
+                    <div class="doctor-card__info">
+                        <h3>Dr. James Anderson</h3>
+                        <span class="doctor-card__specialty">Neurologist</span>
+                        <div class="doctor-card__meta">
+                            <div class="doctor-card__rating">
+                                <i class="fa-solid fa-star"></i> 4.8
+                            </div>
+                            <span>15+ yrs experience</span>
+                        </div>
+                        <a href="#" class="btn btn--primary btn--sm btn--full">Book Appointment</a>
+                    </div>
+                </div>
+                <div class="doctor-card" data-animate="fade-up" data-delay="200">
+                    <div class="doctor-card__image">
+                        <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Dr. Michael Chen">
+                        <div class="doctor-card__status">
+                            <span class="status-dot status-dot--busy"></span> In Session
+                        </div>
+                    </div>
+                    <div class="doctor-card__info">
+                        <h3>Dr. Michael Chen</h3>
+                        <span class="doctor-card__specialty">Dermatologist</span>
+                        <div class="doctor-card__meta">
+                            <div class="doctor-card__rating">
+                                <i class="fa-solid fa-star"></i> 4.9
+                            </div>
+                            <span>10+ yrs experience</span>
+                        </div>
+                        <a href="#" class="btn btn--primary btn--sm btn--full">Book Appointment</a>
+                    </div>
+                </div>
+                <div class="doctor-card" data-animate="fade-up" data-delay="300">
+                    <div class="doctor-card__image">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Dr. Emily Roberts">
+                        <div class="doctor-card__status">
+                            <span class="status-dot"></span> Available
+                        </div>
+                    </div>
+                    <div class="doctor-card__info">
+                        <h3>Dr. Emily Roberts</h3>
+                        <span class="doctor-card__specialty">Psychiatrist</span>
+                        <div class="doctor-card__meta">
+                            <div class="doctor-card__rating">
+                                <i class="fa-solid fa-star"></i> 4.7
+                            </div>
+                            <span>8+ yrs experience</span>
+                        </div>
+                        <a href="#" class="btn btn--primary btn--sm btn--full">Book Appointment</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== STATS ========== -->
+    <section class="stats" id="stats">
+        <div class="container stats__container">
+            <div class="stat-item" data-animate="fade-up">
+                <div class="stat-item__icon"><i class="fa-solid fa-users"></i></div>
+                <h3 class="stat-item__number" data-target="50000">0</h3>
+                <p class="stat-item__label">Happy Patients</p>
+            </div>
+            <div class="stat-item" data-animate="fade-up" data-delay="100">
+                <div class="stat-item__icon"><i class="fa-solid fa-user-doctor"></i></div>
+                <h3 class="stat-item__number" data-target="200">0</h3>
+                <p class="stat-item__label">Expert Doctors</p>
+            </div>
+            <div class="stat-item" data-animate="fade-up" data-delay="200">
+                <div class="stat-item__icon"><i class="fa-solid fa-stethoscope"></i></div>
+                <h3 class="stat-item__number" data-target="150000">0</h3>
+                <p class="stat-item__label">Consultations Done</p>
+            </div>
+            <div class="stat-item" data-animate="fade-up" data-delay="300">
+                <div class="stat-item__icon"><i class="fa-solid fa-star"></i></div>
+                <h3 class="stat-item__number" data-target="4.9" data-decimal="true">0</h3>
+                <p class="stat-item__label">Average Rating</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS ========== -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Testimonials</span>
+                <h2 class="section-title">What Our <span class="gradient-text">Patients Say</span></h2>
+                <p class="section-subtitle">Real stories from real patients who experienced MediConnect's care.</p>
+            </div>
+            <div class="testimonials__wrapper" data-animate="fade-up">
+                <div class="testimonials__track" id="testimonialTrack">
+                    <div class="testimonial-card">
+                        <div class="testimonial-card__stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-card__text">"MediConnect saved me hours of waiting at the hospital. I got a video consultation within 10 minutes and my prescription was sent directly to my pharmacy. Absolutely amazing service!"</p>
+                        <div class="testimonial-card__author">
+                            <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Anna Johnson">
+                            <div>
+                                <strong>Anna Johnson</strong>
+                                <span>Marketing Manager</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-card__stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-card__text">"As a busy professional, I rarely have time for doctor visits. MediConnect lets me consult specialists during my lunch break. The AI symptom checker is incredibly accurate!"</p>
+                        <div class="testimonial-card__author">
+                            <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Robert Kim">
+                            <div>
+                                <strong>Robert Kim</strong>
+                                <span>Software Engineer</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-card__stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <p class="testimonial-card__text">"The mental health support I received through MediConnect has been life-changing. My therapist is wonderful, and being able to do sessions from home makes it so much easier."</p>
+                        <div class="testimonial-card__author">
+                            <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="Lisa Chen">
+                            <div>
+                                <strong>Lisa Chen</strong>
+                                <span>University Student</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonials__controls">
+                    <button class="testimonial-btn testimonial-btn--prev" id="testimonialPrev" aria-label="Previous testimonial">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+                    <div class="testimonials__dots" id="testimonialDots"></div>
+                    <button class="testimonial-btn testimonial-btn--next" id="testimonialNext" aria-label="Next testimonial">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FAQ ========== -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">FAQ</span>
+                <h2 class="section-title">Frequently Asked <span class="gradient-text">Questions</span></h2>
+                <p class="section-subtitle">Find quick answers to common questions about our telemedicine services.</p>
+            </div>
+            <div class="faq__list" data-animate="fade-up">
+                <div class="faq-item">
+                    <button class="faq-item__question" aria-expanded="false">
+                        <span>How do I schedule a video consultation?</span>
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>Simply create an account, browse our list of specialists, select your preferred doctor, choose an available time slot, and confirm your booking. You'll receive a video link via email and SMS before your appointment.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-item__question" aria-expanded="false">
+                        <span>Is my medical data secure on MediConnect?</span>
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>Absolutely. We use end-to-end encryption for all consultations and comply with HIPAA regulations. Your medical records are stored securely and only accessible by you and your authorized healthcare providers.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-item__question" aria-expanded="false">
+                        <span>What insurance plans do you accept?</span>
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>We accept most major insurance plans including Blue Cross, Aetna, United Healthcare, and Cigna. You can check your specific coverage by entering your insurance details in your account settings.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-item__question" aria-expanded="false">
+                        <span>Can I get prescriptions through telemedicine?</span>
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>Yes, our doctors can prescribe medications electronically after your consultation. E-prescriptions are sent directly to your preferred pharmacy for convenient pickup or delivery.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-item__question" aria-expanded="false">
+                        <span>What if I need emergency medical help?</span>
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>For life-threatening emergencies, always call 911 or visit your nearest emergency room. Our 24/7 emergency consultation service is designed for urgent but non-life-threatening medical issues where you need immediate professional guidance.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== NEWSLETTER / CTA ========== -->
+    <section class="newsletter" id="contact">
+        <div class="container">
+            <div class="newsletter__card" data-animate="fade-up">
+                <div class="newsletter__content">
+                    <h2>Ready to Take Control of Your Health?</h2>
+                    <p>Join 50,000+ patients who trust MediConnect for their healthcare needs. Get started with a free consultation today.</p>
+                </div>
+                <form class="newsletter__form" id="newsletterForm">
+                    <div class="newsletter__input-group">
+                        <input type="email" placeholder="Enter your email address" required aria-label="Email address">
+                        <button type="submit" class="btn btn--primary">
+                            Get Started <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                    <p class="newsletter__note">
+                        <i class="fa-solid fa-lock"></i>
+                        We respect your privacy. Unsubscribe anytime.
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="#" class="header__logo">
+                        <div class="logo-icon">
+                            <i class="fa-solid fa-heartbeat"></i>
+                        </div>
+                        <span>Medi<strong>Connect</strong></span>
+                    </a>
+                    <p>Making quality healthcare accessible to everyone, everywhere. Your trusted partner in telemedicine.</p>
+                    <div class="footer__socials">
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer__links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#doctors">Our Doctors</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer__links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Video Consultation</a></li>
+                        <li><a href="#">AI Symptom Checker</a></li>
+                        <li><a href="#">E-Prescriptions</a></li>
+                        <li><a href="#">Mental Health</a></li>
+                        <li><a href="#">Lab Reports</a></li>
+                    </ul>
+                </div>
+                <div class="footer__contact">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><i class="fa-solid fa-location-dot"></i> 123 Health Avenue, Medical City</li>
+                        <li><i class="fa-solid fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fa-solid fa-envelope"></i> support@mediconnect.com</li>
+                        <li><i class="fa-solid fa-clock"></i> 24/7 Available</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2026 MediConnect. All rights reserved.</p>
+                <div class="footer__bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
